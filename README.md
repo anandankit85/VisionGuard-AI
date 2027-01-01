@@ -1,6 +1,6 @@
 # VisionGuard AI — Smart Home Video Event Detection & Retrieval
 
-A portfolio project designed around the advertised InstaVision Junior Applied AI Engineer skill areas. It analyses sample video, detects selected objects, stores timestamped event descriptions, exposes REST APIs, supports semantic retrieval with ChromaDB, and provides a monitoring dashboard.
+A portfolio project designed around the advertised Junior Applied AI Engineer skill areas. It analyses sample video, detects selected objects, stores timestamped event descriptions, exposes REST APIs, supports semantic retrieval with ChromaDB, and provides a monitoring dashboard.
 
 > **Honest scope:** this repository is a local-first learning/MVP implementation. It uses a pretrained YOLOv8n model for inference; it does not claim custom model training, segmentation, production-grade RAG, AWS deployment, ArgoCD, or a production monitoring service. Those are documented extension tasks. Use only synthetic, public-domain, or appropriately licensed footage. Do not upload private household footage without informed consent.
 
